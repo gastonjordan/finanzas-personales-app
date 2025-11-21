@@ -196,7 +196,7 @@ export default function App() {
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
               <div>
                 <h1 className="text-slate-900 mb-2">
-                  Control Financiero Personal
+                  Control Financiero Personal1
                 </h1>
                 <p className="text-slate-600">
                   Administra tus ingresos, gastos e inversiones
